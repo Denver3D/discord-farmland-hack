@@ -1,3 +1,17 @@
+# WARNING
+
+Be careful of Denver3D, he is a scammer!
+
+He scammed me 100 USD on Discord: he got the money then ghosted me 😢
+
+He can scam you from many websites. Here is a list of those I know:
+- Discord main account: denver3D (diplayed name Denver3D)
+- Discord second account: starbdo (displayed name Chaitan)
+- EpicNPC: Tommy18 https://www.epicnpc.com/members/tommy18.454792
+- G2G: Tommy18 https://www.g2g.com/tommy18
+
+If he keeps ghosting me, I will expose more, including his real identity!
+
 # [Discord] Farmland Coin Hack
 
 ![Logo](https://i.imgpost.net/2025/08/23/Cj6xK.png)
